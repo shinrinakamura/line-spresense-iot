@@ -188,7 +188,7 @@ device/Spresense_MQTT_HTTPS_Camera/Spresense_MQTT_HTTPS_Camera.ino
 - 外部公開・本番利用に進む前に、`npm audit --prefix node-red` などで依存関係の脆弱性を確認し、対応を判断してください。
 - SpresenseのMQTT再接続速度、プロセスの自動起動、公開URLの固定化などは未対応です。
 
-## 今後追加・改善する内容
+## 今後追加・改善が必要な内容
 
 - デバイス側設定ファイルのテンプレート化と、認証情報の誤コミット防止
 - MQTT再接続時間の短縮と通信の安定性確認
@@ -210,3 +210,8 @@ device/Spresense_MQTT_HTTPS_Camera/Spresense_MQTT_HTTPS_Camera.ino
 | `node-red/examples/line-spresense-e2e.json` | LINE～MQTT～画像保存・返信のNode-REDフロー |
 | `node-red/settings.js` | Node-RED設定 |
 
+
+## 質問・不具合・改善提案について
+
+本書やサンプルコードについて、ご不明な点やお気づきの点がありましたら、[GitHub Issues](https://github.com/line-community-developer/techbookfest21-gas-linebot/issues) からお知らせください。
+いただいたご質問やご意見は、今後の内容改善の参考にさせていただきます。
