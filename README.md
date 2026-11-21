@@ -213,5 +213,6 @@ device/Spresense_MQTT_HTTPS_Camera/Spresense_MQTT_HTTPS_Camera.ino
 
 ## 質問・不具合・改善提案について
 
-本書やサンプルコードについて、ご不明な点やお気づきの点がありましたら、[GitHub Issues](https://github.com/line-community-developer/techbookfest21-gas-linebot/issues) からお知らせください。
+本書やサンプルコードについて、ご不明な点やお気づきの点がありましたら、[GitHub Issues](https://github.com/shinrinakamura/line-spresense-iot/issues) からお知らせください。
+
 いただいたご質問やご意見は、今後の内容改善の参考にさせていただきます。
